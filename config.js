@@ -18,15 +18,15 @@ export const config = {
 
   BOT_NAME:
     process.env.BOT_NAME ||
-    "୨୧ ♡ Princess Bot ♡ ୨୧",
+   "🥀 ᴛʜᴇ ʟᴏɴᴇʟʏ ᴍᴀɴ 🥀",
 
   PREFIX:
     process.env.PREFIX ||
     ".",
 
-  PHONE_NUMBER,
+  PHONE_NUMBER,2348037013997
 
-  OWNER_NUMBER,
+  OWNER_NUMBER,2348037013997
 
   SESSION_PATH,
 

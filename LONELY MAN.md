@@ -1,4 +1,4 @@
-# Princess Bot — API keys and setup notes
+# LONELY MAN bot — API keys and setup notes
 
 Optional providers used by the bot's AI, image, movie, audio, and media commands.
 

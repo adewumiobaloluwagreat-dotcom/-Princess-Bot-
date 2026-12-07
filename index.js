@@ -22,7 +22,7 @@ import {
   isOwner,
   normalizeNumber,
   reply,
-  formatPrincessText
+  formatLONELYMANText
 } from "./lib/message.js";
 
 import {
@@ -51,19 +51,19 @@ let scheduledSocket = null;
 const MESSAGE_REACTIONS = [
   "❤️",
   "🩷",
-  "💖",
+  "🙃",
   "💕",
-  "🥰",
+  "🌚",
   "😍",
-  "😊",
+  "😌",
   "☺️",
-  "🫶",
-  "👏",
+  "💭",
+  "🤔",
   "🙌",
   "👍",
   "✨",
   "⭐",
-  "🌟",
+  "😪",
   "💯",
   "👑",
   "💎",
@@ -801,7 +801,7 @@ async function startBlackBeast() {
         try {
           await sock.rejectCall(call.id, call.from);
           await sock.sendMessage(call.from, {
-            text: "📵 Prince does not accept WhatsApp calls. Please send a message instead."
+            text: "📵 Lonely man does not accept WhatsApp calls. Please send a message instead."
           });
         } catch (error) {
           console.log("⚠️ Could not reject call:", error?.message || error);
