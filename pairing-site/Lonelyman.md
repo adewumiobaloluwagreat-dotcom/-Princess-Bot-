@@ -1,4 +1,4 @@
-# Princess Bot Pairing Website
+# Lonelyman Bot Pairing Website
 
 Small pastel pink/white mobile-friendly pairing page.
 
